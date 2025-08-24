@@ -11,10 +11,9 @@ A **Streamlit-based AI-powered tool** that converts meeting videos into concise,
 *  Clean and interactive **Streamlit UI**.
 *  Works with any meeting recording (MP4, etc.).
 
-
 ##  Project Structure
 
-```bash
+```
 meeting_summarizer/
 │── app.py                 # Main Streamlit app (UI)
 │── utils/
@@ -24,20 +23,44 @@ meeting_summarizer/
 │── data/
 │   ├── Meeting_Video.mp4   # Example input file
 │── requirements.txt        # Dependencies
-│── venv/                   # Virtual environment (ignored in Git)
-│── README.md               # Project documentation
+│── .env                    # API keys and environment variables
+│── README.md
 ```
 
-##  Usage
+## Installation
 
-Upload a **meeting video file**, and the app will:
+1. **Clone the repository**
 
-1. Extract audio
-2. Transcribe speech to text
-3. Generate a structured summary
+   ```bash
+   git clone https://github.com/<your-username>/meeting_summarizer.git
+   cd meeting_summarizer
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Set up environment variables**
+   Create a `.env` file in the root directory with your API keys:
+
+   ```
+   GROQ_API_KEY=your_groq_api_key
+   ```
+
+## Usage
+
+Run the Streamlit app:
+
+```bash
+streamlit run app.py
+```
+
+Then open your browser at [http://localhost:8501](http://localhost:8501).
 
 
-##  Example Output
+## Example Output
 
 **Input:** `Meeting_Video.mp4`
 **Output Summary:**
@@ -47,7 +70,7 @@ Upload a **meeting video file**, and the app will:
 * Planned next sprint for product launch
 
 
-##  Tech Stack
+## Tech Stack
 
 * [Python](https://www.python.org/)
 * [Streamlit](https://streamlit.io/)
@@ -55,8 +78,7 @@ Upload a **meeting video file**, and the app will:
 * [Groq Llama](https://groq.com/) – Summarization
 
 
-
-##  Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome!
 Feel free to fork this repo and submit a pull request.
