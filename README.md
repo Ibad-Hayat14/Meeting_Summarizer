@@ -32,7 +32,7 @@ meeting_summarizer/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<your-username>/meeting_summarizer.git
+   git clone https://github.com/Ibad-Hayat14/meeting_summarizer.git
    cd meeting_summarizer
    ```
 
